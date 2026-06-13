@@ -1,0 +1,6 @@
+{
+  "name": "AK Dream City - Ultra Luxury Real Estate Portfolio",
+  "description": "Enterprise-level digital experience for A. K. Infradream Limited (AK Dream City), showcasing ultra-exclusive residential and layout developments in Uttar Pradesh, Bihar, and Madhya Pradesh with advanced projection modeling, automated concierge, and dynamic growth mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

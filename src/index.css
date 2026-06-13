@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", "Manrope", sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --color-gold-accent: #D4AF37;
+  --color-gold-cream: #FCF6BA;
+  --color-luxury-dark: #0A0A0C;
+  --color-luxury-card: #121215;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0A0A0C;
+}
+
+/* Sophisticated glassmorphism components */
+.glass-panel {
+  background-color: rgba(18, 18, 21, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.02);
+}
+
+.glass-panel-gold {
+  background-color: rgba(18, 18, 21, 0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.12);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(212, 175, 55, 0.05);
+}
+
+.premium-gradient-text {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F1E4C3 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #BF953F 0%, #FCF6BA 30%, #B38728 70%, #FBF5B7 100%);
+}
+
+.gold-glow-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.premium-card-transition {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.premium-card-transition:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.08);
+}
+
+::selection {
+  background-color: #D4AF37;
+  color: #000;
+}
+
+/* Custom continuous micro gold-glimmer particle animation background */
+@keyframes goldGlow {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(212,175,55,0.1), 0 0 20px rgba(212,175,55,0.05);
+  }
+  50% {
+    text-shadow: 0 0 15px rgba(212,175,55,0.3), 0 0 30px rgba(212,175,55,0.15);
+  }
+}
+
+.gold-glimmer {
+  animation: goldGlow 6s infinite ease-in-out;
+}
+
+/* Dynamic custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Hide navigation map scrollbars */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
